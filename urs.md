@@ -1,4 +1,3 @@
-
 # User Requirement Specification
 
 ## MUST HAVE
@@ -6,16 +5,19 @@
 **User accounts and authentication**
 - Users must be able to create an account and log in.
 - Users must be able to log out of their account.
+- Users must be able to delete their account and data.
 
 **Map and recommendations**
 - After logging in, users must be presented with an interactive map.
 - Users must be able to place markers on the map to save recommendations for locations such as restaurants, activities, hotels and attractions.
 - Users must be able to view their own previously saved markers.
+- Users must be able to edit and delete their own markers.
 - Users must be able to view recommendations shared by people they follow, such as friends and family.
 - Users must be able to remove recommendations they dont want to see anymore.
 
 **Social features**
 - Users must be able to add and follow other users.
+- Users do not have to accept a follow, anyone who follows will see their recommendations.
 - Users must be able to see the activity and recommendations of people they follow.
 
 **Trip planning**
